@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Manrope:wght@200..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-headline: "Newsreader", serif;
+  --font-body: "Manrope", sans-serif;
+  --font-label: "Manrope", sans-serif;
+
+  --color-primary: #1A1A1A;
+  --color-primary-container: #333333;
+  --color-on-primary: #ffffff;
+  --color-secondary: #888888;
+  --color-secondary-fixed: #EFECE7;
+  --color-surface: #FAF9F6;
+  --color-surface-container: #EFECE7;
+  --color-surface-container-low: #F5F5F5;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-high: #EBEAE7;
+  --color-surface-container-highest: #E0DFDB;
+  --color-on-surface: #1A1A1A;
+  --color-on-surface-variant: #444444;
+  --color-outline-variant: rgba(0, 0, 0, 0.05);
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-body selection:bg-primary selection:text-white;
+  }
+
+  .text-editorial-lg {
+    @apply font-headline text-6xl md:text-8xl font-light tracking-tight leading-[1.1];
+  }
+
+  .text-editorial-md {
+    @apply font-headline text-4xl md:text-5xl font-light leading-tight;
+  }
+}
+
+.glass-nav {
+  @apply bg-surface/90 backdrop-blur-md border-b border-outline-variant;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
